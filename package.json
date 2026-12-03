@@ -1,7 +1,7 @@
 {
   "name": "@vinzzstarid/baileys",
   "type": "module",
-  "version": "7.0.0",
+  "version": "4.12.1",
   "description": "A WebSockets library for interacting with WhatsApp Web",
   "keywords": [
     "whatsapp",
@@ -12,7 +12,7 @@
     "url": "git+https://github.com/VinzzStar/vinzz-baileys.git"
   },
   "license": "MIT",
-  "author": "Rajeh Taher",
+  "author": "VinzzStar",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
