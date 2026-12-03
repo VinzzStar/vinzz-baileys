@@ -1,5 +1,5 @@
 {
-  "name": "@whiskeysockets/baileys",
+  "name": "@vinzzstarid/baileys",
   "type": "module",
   "version": "7.0.0",
   "description": "A WebSockets library for interacting with WhatsApp Web",
@@ -7,9 +7,9 @@
     "whatsapp",
     "automation"
   ],
-  "homepage": "https://github.com/WhiskeySockets/Baileys/",
+  "homepage": "https://github.com/VinzzStar/vinzz-baileys",
   "repository": {
-    "url": "git@github.com:WhiskeySockets/Baileys.git"
+    "url": "git+https://github.com/VinzzStar/vinzz-baileys.git"
   },
   "license": "MIT",
   "author": "Rajeh Taher",
