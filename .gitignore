@@ -1,0 +1,24 @@
+# Dependencies & Environment
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Session & file sensitif lokal
+session/
+sessions/
+auth_info*/
+baileys_auth*/
+
+# Python build & cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+
+# OS & Logs
+*.log
+.DS_Store
+Thumbs.db
