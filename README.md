@@ -1,4 +1,4 @@
-# VINZZSTAR Baileys Custom (`@whiskeysockets/baileys` v7.0.0)
+# VINZZSTAR Baileys Custom (`@whiskeysockets/baileys` v7.0.4)
 
 Dokumentasi lengkap **arsitektur, logika, dan alur kerja** bot WhatsApp berbasis `@whiskeysockets/baileys` v7.0.0 yang telah dimodifikasi, beserta struktur file uji (`index.js`, `settings.js`, `command.js`).
 
